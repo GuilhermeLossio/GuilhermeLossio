@@ -3,11 +3,16 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Guilherme Lossio | AI &amp; ML Engineer</title>
+    <title>Guilherme Lossio | Senior Machine Learning Engineer</title>
     <meta
       name="description"
       content="AI and ML engineering portfolio of Guilherme Lossio: production audio, recommendation systems, model serving, cloud data pipelines and quantum ML research."
     />
+    <link rel="canonical" href="https://guilhermelossio.github.io/GuilhermeLossio/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://guilhermelossio.github.io/GuilhermeLossio/" />
+    <meta property="og:title" content="Guilherme Lossio | Senior Machine Learning Engineer" />
+    <meta property="og:description" content="Multilingual speech synthesis, recommendation policy evaluation and model serving. Read engineering case studies and request my résumé." />
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
     <link rel="stylesheet" href="styles.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -55,21 +60,15 @@
             height="250"
           />
           <div class="container hero-copy">
-            <p class="eyebrow">Engineering portfolio · São Paulo</p>
+            <p class="eyebrow">São Paulo, Brazil · Open to international remote roles</p>
             <h1 id="hero-title">Guilherme <span>Lossio</span></h1>
-            <p class="subtitle">AI &amp; ML Engineer</p>
-            <p class="lead">
-              From research to reliable systems.<br />Production audio, applied
-              machine learning and cloud-native engineering.
-            </p>
+            <p class="subtitle">Senior Machine Learning Engineer</p>
+            <p class="lead">I build speech and model-serving systems. At Erole, I built the dubbing pipeline that delivered over 20,000 multilingual voice lines.</p>
             <div class="hero-cta">
-              <a class="btn primary" href="#projects"
-                >View projects <span aria-hidden="true">↗</span></a
-              ><a class="btn" href="#contact">Contact</a>
+              <a class="btn primary" href="mailto:guilhermelossio@gmail.com?subject=Senior%20Machine%20Learning%20Engineer%20r%C3%A9sum%C3%A9">Request résumé</a>
+              <a class="btn" href="#project-erole" data-featured-link>Explore case studies</a>
+              <a class="btn" href="https://www.linkedin.com/in/guilherme-lossio">LinkedIn</a>
             </div>
-            <p class="hero-note">
-              Python Backend &amp; MLOps · Open to international remote roles
-            </p>
           </div>
           <img
             class="section-divider ornament"
@@ -132,7 +131,7 @@
               <div>
                 <strong>20%+</strong
                 ><span
-                  >Mean inference latency reduction per release in Erole's audio
+                  >Reduction in mean inference latency in Erole's audio
                   pipeline</span
                 >
               </div>
@@ -151,10 +150,9 @@
           <div class="container">
             <div class="section-head">
               <p class="eyebrow">02 / Selected works</p>
-              <h2 id="projects-title">Systems with a story.</h2>
+              <h2 id="projects-title">Engineering case studies</h2>
               <p>
-                A selection of implemented products, engineering foundations and
-                research in progress.
+                Professional work, applied ML projects and research.
               </p>
             </div>
             <div class="tabs" role="tablist" aria-label="Project categories">
@@ -189,14 +187,31 @@
                 tabindex="0"
               >
                 <div class="opus-list">
-                  <article id="project-ecloe" class="opus reveal">
+                  <article id="project-erole" class="opus reveal">
                     <header class="opus-header">
                       <span class="opus-numeral" aria-hidden="true">I</span>
+                      <div>
+                        <p class="project-category">Professional work · Erole Marketing Agency · 2023–2026</p>
+                        <h3>Multilingual speech synthesis</h3>
+                      </div>
+                    </header>
+                    <div class="project-copy">
+                      <p>I designed and built an in-house dubbing pipeline for short-form campaigns. I separated rendering from request handling so multiple languages could be generated in parallel.</p>
+                      <p class="project-evidence">Batching and rendering changes cut mean inference latency by over 20%. The pipeline delivered over 20,000 voice lines across languages.</p>
+                    </div>
+                    <footer class="project-footer">
+                      <p class="stack-line">Python · PyTorch · Coqui TTS · PyAudio</p>
+                      <a class="text-link" href="tts-latency.html">Engineering note · Measuring TTS latency ↗</a>
+                    </footer>
+                  </article>
+                  <article id="project-ecloe" class="opus reveal">
+                    <header class="opus-header">
+                      <span class="opus-numeral" aria-hidden="true">II</span>
                       <div>
                         <p class="project-category">
                           Next-best-action recommendation engine
                         </p>
-                        <h3>ECloe</h3>
+                        <h3>ECloe · Recommendation policy evaluation</h3>
                       </div>
                       <span class="tag"
                         >Implemented MVP · simulated ecosystem</span
@@ -229,10 +244,7 @@
                         recommendation model.
                       </p>
                       <p class="project-evidence">
-                        Offline simulation: the deterministic baseline led the
-                        evaluated policies with 252 rewards over 17,232 rounds
-                        (1.46% conversion). These are simulated evaluation
-                        results, not live business outcomes.
+                        I selected the deterministic baseline after it led the offline evaluation with 252 rewards over 17,232 rounds (1.46% simulated conversion). The three adaptive policies remained challengers.
                       </p>
                     </div>
                     <footer class="project-footer">
@@ -250,12 +262,12 @@
                   </article>
                   <article id="project-forecasting" class="opus reveal">
                     <header class="opus-header">
-                      <span class="opus-numeral" aria-hidden="true">II</span>
+                      <span class="opus-numeral" aria-hidden="true">III</span>
                       <div>
                         <p class="project-category">
                           Classical models, quantum experiments
                         </p>
-                        <h3>Stock Forecasting</h3>
+                        <h3>Stock forecasting · Model release controls</h3>
                       </div>
                       <span class="tag"
                         >Classical serving · offline quantum research</span
@@ -309,7 +321,7 @@
                   </article>
                   <article id="project-deneb" class="opus reveal">
                     <header class="opus-header">
-                      <span class="opus-numeral" aria-hidden="true">III</span>
+                      <span class="opus-numeral" aria-hidden="true">IV</span>
                       <div>
                         <p class="project-category">
                           Engineering-focused language model research
@@ -351,7 +363,7 @@
                   </article>
                   <article id="project-b3" class="opus reveal">
                     <header class="opus-header">
-                      <span class="opus-numeral" aria-hidden="true">IV</span>
+                      <span class="opus-numeral" aria-hidden="true">V</span>
                       <div>
                         <p class="project-category">
                           An event-driven market data platform
@@ -393,7 +405,7 @@
                   </article>
                   <article id="project-fipe" class="opus reveal">
                     <header class="opus-header">
-                      <span class="opus-numeral" aria-hidden="true">V</span>
+                      <span class="opus-numeral" aria-hidden="true">VI</span>
                       <div>
                         <p class="project-category">
                           A catalog with AI-assisted discovery
