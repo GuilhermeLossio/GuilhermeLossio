@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Measuring TTS latency | Guilherme Lossio</title>
+    <meta name="description" content="A practical measurement plan for multilingual speech synthesis, from request arrival to playable audio." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <article class="container manuscript-section">
+        <a class="text-link" href="index.html#project-erole">← Erole case study</a>
+        <p class="eyebrow">Engineering note · Guilherme Lossio</p>
+        <h1>Measuring TTS latency</h1>
+        <div class="project-copy">
+          <p>At Erole, batching and changes to audio rendering reduced mean inference latency by over 20%. For someone waiting to hear a line, inference accounts for only part of the delay. Here is how I would design a benchmark to capture both experiences.</p>
+          <h2>Time the whole request</h2>
+          <p>Record request arrival, inference start, inference completion and the moment the rendered file is ready. The interval before inference includes queueing and preprocessing. The final interval captures rendering and file output. For streaming, also record when the first playable chunk reaches the client.</p>
+          <h2>Compare equivalent workloads</h2>
+          <p>Replay the same texts and voices on the same hardware in both versions. Group results by language and utterance length. Measure cold starts separately, then repeat with concurrent requests. A batch can finish more lines per minute while making the first request wait longer.</p>
+          <h2>Decide what improved</h2>
+          <p>Report sample count, mean inference time, p95 end-to-end time and audio seconds generated per wall-clock second. Compare output quality on paired audio samples. If throughput improves while p95 grows, the change may suit overnight dubbing but hurt an interactive preview.</p>
+        </div>
+      </article>
+    </main>
+  </body>
+</html>
